@@ -1,0 +1,26 @@
+[project]
+name = "forecast-to-decision"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "datasetsforecast>=1.1.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scipy>=1.18.1",
+    "statsforecast>=2.0.1",
+    "tabulate>=0.10.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 130
